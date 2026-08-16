@@ -1,4 +1,4 @@
-name: Build OpenWrt for specific target and release
+name: 构建固件Build OpenWrt for specific target and release
 
 permissions:
   contents: write
