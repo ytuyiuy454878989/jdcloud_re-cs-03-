@@ -7,7 +7,7 @@ permissions:
 on:
   workflow_dispatch:
   #push:
-  schedule:
+  #schedule:
     #- cron: "57 5 */30 * *"
 
 env:
